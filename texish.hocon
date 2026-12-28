@@ -1,0 +1,8 @@
+package { name = "montecarlo", version = "1.0.0", license = "OFL-1.1", texish = "0.0.4" }
+typeface {
+  license = "fonts/MonteCarlo/OFL.txt"
+  script = "Latn"
+  faces = [
+    { file = "fonts/MonteCarlo/MonteCarlo-Regular.ttf", style = "regular" }
+  ]
+}
