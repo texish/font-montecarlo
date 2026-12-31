@@ -1,5 +1,6 @@
-package { name = "montecarlo", version = "1.0.0", license = "OFL-1.1", texish = "0.0.4" }
+package { name = "montecarlo", version = "1.1.0", license = "OFL-1.1", texish = "0.0.5" }
 typeface {
+  title = "MonteCarlo"
   license = "fonts/MonteCarlo/OFL.txt"
   script = "Latn"
   faces = [
